@@ -1,0 +1,8 @@
+/input/
+/.work/
+/lean/.lake/
+/lean/scratch/
+__pycache__/
+*.log
+*.aux
+*.out
